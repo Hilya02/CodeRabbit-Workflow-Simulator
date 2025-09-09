@@ -1,0 +1,5 @@
+{
+  "name": "CodeRabbit Workflow Simulator",
+  "description": "An interactive guide that simulates the process of using CodeRabbit to review pull requests on GitHub, from local changes to final approval.",
+  "requestFramePermissions": []
+}
